@@ -1,8 +1,10 @@
 # Feature Specification: [FEATURE NAME]
 
-**Feature Branch**: `[###-feature-name]`  
+**Feature Branch**: `N/A (wrapper repo)`  
 **Created**: [DATE]  
 **Status**: Draft  
+**ENGID Initiative**: [ENGID-KEY or "None"]  
+**Epic**: [EPIC-KEY or "Pending creation"]  
 **Input**: User description: "$ARGUMENTS"
 
 ## User Scenarios & Testing *(mandatory)*
